@@ -1,4 +1,12 @@
-# BossFit — versão web
+<!-- topo:inicio -->
+<p align="center">
+  <img src="./.github/readme/banner.svg" alt="FitSmart — Coach fitness no navegador com login, treino do dia, plano alimentar e gamificação." width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-1e2029?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1e2029?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-1e2029?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Firebase-1e2029?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/> <img src="https://img.shields.io/badge/Chart.js-1e2029?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
+</p>
+<!-- topo:fim -->
 
 Primeira versão do BossFit: um coach fitness no navegador, com login, treino do dia, plano alimentar e gamificação.
 
